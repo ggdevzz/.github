@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/ggdevzz/.github/profile/banner.svg" alt="ggdevzz banner" width="100%" />
+<img src="https://raw.githubusercontent.com/ggdevzz/.github/refs/heads/main/banner.svg" alt="ggdevzz banner" width="100%" />
 
 <div align="center">
 
